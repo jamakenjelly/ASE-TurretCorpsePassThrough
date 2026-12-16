@@ -1,0 +1,6 @@
+{
+  "FullName": "TurretCorpsePassThrough",
+  "Description": "Turret shots pass through dead dinos and dead players instead of being soaked up by the body, so they reach the live target behind it.",
+  "Version": 1.0,
+  "MinApiVersion": 3.56
+}
